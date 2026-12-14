@@ -470,6 +470,31 @@
       "language": "LANG_ENGLISH"
     },
     {
+      "id": "micronaut-cloud-database-aws-oracle",
+      "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-gradle-java/",
+      "title": "Connect a Micronaut Data JDBC Application to Oracle AI Database on Amazon RDS",
+      "content_text": "Provision Oracle Database 19c Standard Edition 2 on Amazon RDS and connect a Micronaut Data JDBC application to it.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "authors": [
+        {
+          "name": "Olga Gupalo"
+        }
+      ],
+      "tags": [
+        "database",
+        "oracle",
+        "jdbc",
+        "aws",
+        "data-jdbc",
+        "jdbc-hikari",
+        "flyway",
+        "serialization-jackson",
+        "validation",
+        "test-resources"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
       "id": "micronaut-cloud-database-azure",
       "url": "https://guides.micronaut.io/micronaut-cloud-database-azure-gradle-java/",
       "title": "Connect a Micronaut Data JDBC Application to Azure Database for MySQL",
@@ -1505,6 +1530,29 @@
       "language": "LANG_ENGLISH"
     },
     {
+      "id": "micronaut-email-jakarta",
+      "url": "https://guides.micronaut.io/micronaut-email-jakarta-gradle-java/",
+      "title": "Send Emails with Jakarta Mail from the Micronaut Framework",
+      "content_text": "Learn how to send email through Gmail SMTP with the Micronaut Email Jakarta Mail integration.",
+      "date_published": "2026-12-01T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "email",
+        "jakarta-mail",
+        "smtp",
+        "email-javamail",
+        "http-client",
+        "serialization-jackson",
+        "graalvm",
+        "reactor"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
       "id": "micronaut-email-sendgrid",
       "url": "https://guides.micronaut.io/micronaut-email-sendgrid-gradle-java/",
       "title": "Send Emails with SendGrid from the Micronaut Framework",
@@ -2033,6 +2081,30 @@
       "language": "LANG_ENGLISH"
     },
     {
+      "id": "micronaut-k8s-azure",
+      "url": "https://guides.micronaut.io/micronaut-k8s-azure-gradle-java/",
+      "title": "Deploy a Micronaut Microservices Application to the Azure Kubernetes Service",
+      "content_text": "Deploy a Micronaut application to Azure Kubernetes Service (AKS) with the Micronaut Kubernetes project.",
+      "date_published": "2026-12-08T00:00:00Z",
+      "authors": [],
+      "tags": [
+        "kubernetes",
+        "service-discovery",
+        "AKS",
+        "distributed-configuration",
+        "discovery-kubernetes",
+        "management",
+        "security",
+        "serialization-jackson",
+        "validation",
+        "graalvm",
+        "http-client",
+        "mockito",
+        "kapt"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
       "id": "micronaut-k8s-gcp",
       "url": "https://guides.micronaut.io/micronaut-k8s-gcp-gradle-java/",
       "title": "Service discovery and distributed configuration with Google Kubernetes Engine (GKE)",
@@ -2150,6 +2222,26 @@
         "validation",
         "graalvm",
         "schema-migration"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-mateu",
+      "url": "https://guides.micronaut.io/micronaut-mateu-gradle-java/",
+      "title": "Build a business UI with Mateu and Oracle Redwood",
+      "content_text": "Learn how to declare a CRUD screen and an app shell in plain Java with Mateu, and get a complete web UI with the Oracle Redwood look and no frontend code.",
+      "date_published": "2026-11-21T00:00:00Z",
+      "authors": [
+        {
+          "name": "Miguel Pérez Colom"
+        }
+      ],
+      "tags": [
+        "mateu",
+        "redwood",
+        "crud",
+        "ui",
+        "views"
       ],
       "language": "LANG_ENGLISH"
     },
@@ -2844,6 +2936,26 @@
         "graalvm",
         "object-storage",
         "cloud"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-object-storage-azure",
+      "url": "https://guides.micronaut.io/micronaut-object-storage-azure-gradle-java/",
+      "title": "Use the Micronaut Object Storage API to store files in Azure Blob Storage",
+      "content_text": "Learn how to store, retrieve, and delete profile pictures in Azure Blob Storage using the Micronaut Object Storage API",
+      "date_published": "2026-12-10T00:00:00Z",
+      "authors": [
+        {
+          "name": "Álvaro Sánchez-Mariscal"
+        }
+      ],
+      "tags": [
+        "azure",
+        "cloud",
+        "object-storage",
+        "object-storage-azure",
+        "graalvm"
       ],
       "language": "LANG_ENGLISH"
     },

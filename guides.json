@@ -879,6 +879,64 @@
     ]
   },
   {
+    "title": "Connect a Micronaut Data JDBC Application to Oracle AI Database on Amazon RDS",
+    "intro": "Provision Oracle Database 19c Standard Edition 2 on Amazon RDS and connect a Micronaut Data JDBC application to it.",
+    "authors": [
+      "Olga Gupalo"
+    ],
+    "tags": [
+      "database",
+      "oracle",
+      "jdbc",
+      "aws",
+      "data-jdbc",
+      "jdbc-hikari",
+      "flyway",
+      "serialization-jackson",
+      "validation",
+      "test-resources"
+    ],
+    "category": "Data JDBC",
+    "categories": [
+      "Data JDBC"
+    ],
+    "publicationDate": "2026-12-03",
+    "slug": "micronaut-cloud-database-aws-oracle",
+    "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-maven-groovy/"
+      },
+      {
+        "buildTool": "PYRONAUT",
+        "language": "PYTHON",
+        "url": "https://guides.micronaut.io/micronaut-cloud-database-aws-oracle-pyronaut-python/"
+      }
+    ]
+  },
+  {
     "title": "Connect a Micronaut Data JDBC Application to Azure Database for MySQL",
     "intro": "Learn how to connect a Micronaut Data JDBC application to Microsoft Azure Database for MySQL.",
     "authors": [
@@ -3046,6 +3104,57 @@
     ]
   },
   {
+    "title": "Send Emails with Jakarta Mail from the Micronaut Framework",
+    "intro": "Learn how to send email through Gmail SMTP with the Micronaut Email Jakarta Mail integration.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "email",
+      "jakarta-mail",
+      "smtp",
+      "email-javamail",
+      "http-client",
+      "serialization-jackson",
+      "graalvm",
+      "reactor"
+    ],
+    "category": "Email",
+    "categories": [
+      "Email"
+    ],
+    "publicationDate": "2026-12-01",
+    "slug": "micronaut-email-jakarta",
+    "url": "https://guides.micronaut.io/micronaut-email-jakarta-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-email-jakarta-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-email-jakarta-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-email-jakarta-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-email-jakarta-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-email-jakarta-maven-groovy/"
+      }
+    ]
+  },
+  {
     "title": "Send Emails with SendGrid from the Micronaut Framework",
     "intro": "Learn how to send emails with SendGrid from a Micronaut application.",
     "authors": [
@@ -4113,6 +4222,62 @@
     ]
   },
   {
+    "title": "Deploy a Micronaut Microservices Application to the Azure Kubernetes Service",
+    "intro": "Deploy a Micronaut application to Azure Kubernetes Service (AKS) with the Micronaut Kubernetes project.",
+    "authors": [],
+    "tags": [
+      "kubernetes",
+      "service-discovery",
+      "AKS",
+      "distributed-configuration",
+      "discovery-kubernetes",
+      "management",
+      "security",
+      "serialization-jackson",
+      "validation",
+      "graalvm",
+      "http-client",
+      "mockito",
+      "kapt"
+    ],
+    "category": "Kubernetes",
+    "categories": [
+      "Kubernetes",
+      "Service Discovery",
+      "Distributed Configuration"
+    ],
+    "publicationDate": "2026-12-08",
+    "slug": "micronaut-k8s-azure",
+    "url": "https://guides.micronaut.io/micronaut-k8s-azure-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-k8s-azure-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-k8s-azure-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-k8s-azure-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-k8s-azure-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-k8s-azure-maven-groovy/"
+      }
+    ]
+  },
+  {
     "title": "Service discovery and distributed configuration with Google Kubernetes Engine (GKE)",
     "intro": "Service discovery and distributed configuration in a Micronaut application with Google Kubernetes Engine (GKE)",
     "authors": [
@@ -4354,6 +4519,39 @@
         "buildTool": "MAVEN",
         "language": "GROOVY",
         "url": "https://guides.micronaut.io/micronaut-liquibase-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Build a business UI with Mateu and Oracle Redwood",
+    "intro": "Learn how to declare a CRUD screen and an app shell in plain Java with Mateu, and get a complete web UI with the Oracle Redwood look and no frontend code.",
+    "authors": [
+      "Miguel Pérez Colom"
+    ],
+    "tags": [
+      "mateu",
+      "redwood",
+      "crud",
+      "ui",
+      "views"
+    ],
+    "category": "Views",
+    "categories": [
+      "Views"
+    ],
+    "publicationDate": "2026-11-21",
+    "slug": "micronaut-mateu",
+    "url": "https://guides.micronaut.io/micronaut-mateu-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-mateu-gradle-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-mateu-maven-java/"
       }
     ]
   },
@@ -5746,6 +5944,39 @@
         "buildTool": "MAVEN",
         "language": "JAVA",
         "url": "https://guides.micronaut.io/micronaut-object-storage-aws-maven-java/"
+      }
+    ]
+  },
+  {
+    "title": "Use the Micronaut Object Storage API to store files in Azure Blob Storage",
+    "intro": "Learn how to store, retrieve, and delete profile pictures in Azure Blob Storage using the Micronaut Object Storage API",
+    "authors": [
+      "Álvaro Sánchez-Mariscal"
+    ],
+    "tags": [
+      "azure",
+      "cloud",
+      "object-storage",
+      "object-storage-azure",
+      "graalvm"
+    ],
+    "category": "Object Storage",
+    "categories": [
+      "Object Storage"
+    ],
+    "publicationDate": "2026-12-10",
+    "slug": "micronaut-object-storage-azure",
+    "url": "https://guides.micronaut.io/micronaut-object-storage-azure-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-object-storage-azure-gradle-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-object-storage-azure-maven-java/"
       }
     ]
   },

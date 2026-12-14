@@ -1,0 +1,1 @@
+import{r as e,t}from"./react.yIOJJ3r4.js";import{a as n}from"./dist.B-ltqsxX.js";var r=e(t(),1),i=Object.defineProperty,a=(e,t)=>i(e,`name`,{value:t,configurable:!0}),o=r.useInsertionEffect;function s(e){let t=r.useRef(e);return typeof o==`function`?o(()=>{t.current=e}):n(()=>{t.current=e}),r.useMemo(()=>((...e)=>t.current?.(...e)),[])}a(s,`useCallbackRef`);export{s as t};

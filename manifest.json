@@ -1,7 +1,363 @@
 {
-  "generatedAt": "2026-10-16T07:55:21.563Z",
-  "guideCount": 185,
+  "generatedAt": "2026-12-14T08:04:33.228Z",
+  "guideCount": 190,
   "guides": [
+    {
+      "slug": "micronaut-object-storage-azure",
+      "title": "Use the Micronaut Object Storage API to store files in Azure Blob Storage",
+      "intro": "Learn how to store, retrieve, and delete profile pictures in Azure Blob Storage using the Micronaut Object Storage API",
+      "authors": [
+        "Álvaro Sánchez-Mariscal"
+      ],
+      "tags": [
+        "azure",
+        "cloud",
+        "object-storage",
+        "object-storage-azure",
+        "graalvm"
+      ],
+      "categories": [
+        "Object Storage"
+      ],
+      "publicationDate": "2026-12-10",
+      "estimatedMinutes": 50,
+      "overviewFile": "micronaut-object-storage-azure.html",
+      "defaultOptionFile": "micronaut-object-storage-azure-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-object-storage-azure-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-object-storage-azure-gradle-java.html",
+          "fragment": "fragments/micronaut-object-storage-azure-gradle-java.html",
+          "zipUrl": "micronaut-object-storage-azure-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-object-storage-azure-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-object-storage-azure-maven-java.html",
+          "fragment": "fragments/micronaut-object-storage-azure-maven-java.html",
+          "zipUrl": "micronaut-object-storage-azure-maven-java.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-k8s-azure",
+      "title": "Deploy a Micronaut Microservices Application to the Azure Kubernetes Service",
+      "intro": "Deploy a Micronaut application to Azure Kubernetes Service (AKS) with the Micronaut Kubernetes project.",
+      "authors": [],
+      "tags": [
+        "kubernetes",
+        "service-discovery",
+        "AKS",
+        "distributed-configuration",
+        "discovery-kubernetes",
+        "management",
+        "security",
+        "serialization-jackson",
+        "validation",
+        "graalvm",
+        "http-client",
+        "mockito",
+        "kapt"
+      ],
+      "categories": [
+        "Kubernetes",
+        "Service Discovery",
+        "Distributed Configuration"
+      ],
+      "publicationDate": "2026-12-08",
+      "estimatedMinutes": 45,
+      "overviewFile": "micronaut-k8s-azure.html",
+      "defaultOptionFile": "micronaut-k8s-azure-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-k8s-azure-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-k8s-azure-gradle-java.html",
+          "fragment": "fragments/micronaut-k8s-azure-gradle-java.html",
+          "zipUrl": "micronaut-k8s-azure-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-k8s-azure-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-k8s-azure-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-k8s-azure-gradle-kotlin.html",
+          "zipUrl": "micronaut-k8s-azure-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-k8s-azure-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-k8s-azure-gradle-groovy.html",
+          "fragment": "fragments/micronaut-k8s-azure-gradle-groovy.html",
+          "zipUrl": "micronaut-k8s-azure-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-k8s-azure-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-k8s-azure-maven-java.html",
+          "fragment": "fragments/micronaut-k8s-azure-maven-java.html",
+          "zipUrl": "micronaut-k8s-azure-maven-java.zip"
+        },
+        {
+          "id": "micronaut-k8s-azure-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-k8s-azure-maven-groovy.html",
+          "fragment": "fragments/micronaut-k8s-azure-maven-groovy.html",
+          "zipUrl": "micronaut-k8s-azure-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-cloud-database-aws-oracle",
+      "title": "Connect a Micronaut Data JDBC Application to Oracle AI Database on Amazon RDS",
+      "intro": "Provision Oracle Database 19c Standard Edition 2 on Amazon RDS and connect a Micronaut Data JDBC application to it.",
+      "authors": [
+        "Olga Gupalo"
+      ],
+      "tags": [
+        "database",
+        "oracle",
+        "jdbc",
+        "aws",
+        "data-jdbc",
+        "jdbc-hikari",
+        "flyway",
+        "serialization-jackson",
+        "validation",
+        "test-resources"
+      ],
+      "categories": [
+        "Data JDBC"
+      ],
+      "publicationDate": "2026-12-03",
+      "estimatedMinutes": 50,
+      "overviewFile": "micronaut-cloud-database-aws-oracle.html",
+      "defaultOptionFile": "micronaut-cloud-database-aws-oracle-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-cloud-database-aws-oracle-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-cloud-database-aws-oracle-gradle-java.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-gradle-java.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-cloud-database-aws-oracle-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-cloud-database-aws-oracle-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-gradle-kotlin.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-cloud-database-aws-oracle-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-cloud-database-aws-oracle-gradle-groovy.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-gradle-groovy.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-cloud-database-aws-oracle-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-cloud-database-aws-oracle-maven-java.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-maven-java.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-maven-java.zip"
+        },
+        {
+          "id": "micronaut-cloud-database-aws-oracle-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-cloud-database-aws-oracle-maven-groovy.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-maven-groovy.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-maven-groovy.zip"
+        },
+        {
+          "id": "micronaut-cloud-database-aws-oracle-pyronaut-python",
+          "label": "Python / Pyronaut",
+          "language": "python",
+          "languageLabel": "Python",
+          "buildTool": "pyronaut",
+          "buildToolLabel": "Pyronaut",
+          "file": "micronaut-cloud-database-aws-oracle-pyronaut-python.html",
+          "fragment": "fragments/micronaut-cloud-database-aws-oracle-pyronaut-python.html",
+          "zipUrl": "micronaut-cloud-database-aws-oracle-pyronaut-python.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-email-jakarta",
+      "title": "Send Emails with Jakarta Mail from the Micronaut Framework",
+      "intro": "Learn how to send email through Gmail SMTP with the Micronaut Email Jakarta Mail integration.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "email",
+        "jakarta-mail",
+        "smtp",
+        "email-javamail",
+        "http-client",
+        "serialization-jackson",
+        "graalvm",
+        "reactor"
+      ],
+      "categories": [
+        "Email"
+      ],
+      "publicationDate": "2026-12-01",
+      "estimatedMinutes": 40,
+      "overviewFile": "micronaut-email-jakarta.html",
+      "defaultOptionFile": "micronaut-email-jakarta-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-email-jakarta-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-email-jakarta-gradle-java.html",
+          "fragment": "fragments/micronaut-email-jakarta-gradle-java.html",
+          "zipUrl": "micronaut-email-jakarta-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-email-jakarta-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-email-jakarta-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-email-jakarta-gradle-kotlin.html",
+          "zipUrl": "micronaut-email-jakarta-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-email-jakarta-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-email-jakarta-gradle-groovy.html",
+          "fragment": "fragments/micronaut-email-jakarta-gradle-groovy.html",
+          "zipUrl": "micronaut-email-jakarta-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-email-jakarta-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-email-jakarta-maven-java.html",
+          "fragment": "fragments/micronaut-email-jakarta-maven-java.html",
+          "zipUrl": "micronaut-email-jakarta-maven-java.zip"
+        },
+        {
+          "id": "micronaut-email-jakarta-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-email-jakarta-maven-groovy.html",
+          "fragment": "fragments/micronaut-email-jakarta-maven-groovy.html",
+          "zipUrl": "micronaut-email-jakarta-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-mateu",
+      "title": "Build a business UI with Mateu and Oracle Redwood",
+      "intro": "Learn how to declare a CRUD screen and an app shell in plain Java with Mateu, and get a complete web UI with the Oracle Redwood look and no frontend code.",
+      "authors": [
+        "Miguel Pérez Colom"
+      ],
+      "tags": [
+        "mateu",
+        "redwood",
+        "crud",
+        "ui",
+        "views"
+      ],
+      "categories": [
+        "Views"
+      ],
+      "publicationDate": "2026-11-21",
+      "estimatedMinutes": 50,
+      "overviewFile": "micronaut-mateu.html",
+      "defaultOptionFile": "micronaut-mateu-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-mateu-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-mateu-gradle-java.html",
+          "fragment": "fragments/micronaut-mateu-gradle-java.html",
+          "zipUrl": "micronaut-mateu-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-mateu-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-mateu-maven-java.html",
+          "fragment": "fragments/micronaut-mateu-maven-java.html",
+          "zipUrl": "micronaut-mateu-maven-java.zip"
+        }
+      ]
+    },
     {
       "slug": "micronaut-data-oracle-sessionless-kafka",
       "title": "Oracle Sessionless Transactions with Micronaut Data and Kafka",

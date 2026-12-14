@@ -1,0 +1,1 @@
+import{f as e,p as t}from"./code-preference-query.C6A7ovl9.js";var n=[`properties`,`yaml`,`toml`,`groovy-config`,`hocon`,`json-config`],r=`micronaut-config-format`;function i(e){return n.includes(e)}function a(){let t=e(r);return i(t)?t:void 0}function o(e){t(r,e)}export{a as n,o as r,i as t};

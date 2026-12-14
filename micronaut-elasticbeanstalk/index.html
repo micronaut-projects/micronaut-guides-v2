@@ -13,7 +13,30 @@ a{color:inherit}
 <title>Redirecting to Deploy a Micronaut application to AWS Elastic Beanstalk</title>
 <script>
 try{const cookieThemeMode=(document.cookie.match(/(?:^|;\s*)micronaut-theme-mode=(light|dark)/)||[])[1];const storedThemeMode=cookieThemeMode||localStorage.getItem("micronaut-web-theme-mode");if(storedThemeMode==="light"||storedThemeMode==="dark"){document.documentElement.style.colorScheme=storedThemeMode;}}catch{}
-location.replace("/micronaut-elasticbeanstalk-gradle-java/" + location.search + location.hash);
+location.replace((()=>{const r={"destination":"/micronaut-elasticbeanstalk-gradle-java/","variants":[{"language":"java","buildTool":"gradle","destination":"/micronaut-elasticbeanstalk-gradle-java/"},{"language":"kotlin","buildTool":"gradle","destination":"/micronaut-elasticbeanstalk-gradle-kotlin/"},{"language":"groovy","buildTool":"gradle","destination":"/micronaut-elasticbeanstalk-gradle-groovy/"},{"language":"java","buildTool":"maven","destination":"/micronaut-elasticbeanstalk-maven-java/"},{"language":"groovy","buildTool":"maven","destination":"/micronaut-elasticbeanstalk-maven-groovy/"}]};try{const resolve=function resolveGuideVariantPreference(sources) {
+	const languages = [
+		"java",
+		"kotlin",
+		"groovy",
+		"python"
+	];
+	const jvmBuildTools = ["gradle", "maven"];
+	const known = (value, values) => value && values.indexOf(value) >= 0 ? value : void 0;
+	const query = sources.query || {};
+	const stored = sources.stored || {};
+	const savedLanguage = known(sources.cookieLanguage, languages) || known(stored.language, languages);
+	const savedJvmBuildTool = known(sources.cookieBuildTool, jvmBuildTools) || known(stored.buildTool, jvmBuildTools);
+	const savedPyronaut = stored.buildTool === "pyronaut";
+	if (!query.language && !query.buildTool && !savedLanguage && !savedJvmBuildTool && !savedPyronaut) return;
+	const queryBuildLanguage = query.buildTool === "pyronaut" ? "python" : query.buildTool ? savedLanguage && savedLanguage !== "python" ? savedLanguage : "java" : void 0;
+	const language = query.language || queryBuildLanguage || savedLanguage || (savedPyronaut && !savedJvmBuildTool ? "python" : "java");
+	return {
+		language,
+		buildTool: query.buildTool || (language === "python" ? "pyronaut" : savedJvmBuildTool || "gradle")
+	};
+};const match=function matchGuideVariant(variants, preference) {
+	return variants.find((variant) => variant.language === preference.language && variant.buildTool === preference.buildTool) || variants.find((variant) => variant.language === preference.language);
+};const c=(n)=>{for(const p of document.cookie.split(";")){const i=p.indexOf("=");if(p.slice(0,i).trim()===n)return p.slice(i+1).trim()}};const q=new URLSearchParams(location.search);const v=(n)=>(q.get(n)||"").trim().toLowerCase()||undefined;let s;try{s=JSON.parse(localStorage.getItem("micronaut-guides-variant-preference")||"null")||undefined}catch{}const p=resolve({query:{language:v("lang"),buildTool:v("build")},stored:s,cookieLanguage:c("micronaut-code-language"),cookieBuildTool:c("micronaut-build-tool")});const m=p&&match(r.variants,p);return m?m.destination:r.destination}catch{return r.destination}})() + location.search + location.hash);
 </script>
 </head>
 <body>
