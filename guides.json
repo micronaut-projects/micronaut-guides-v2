@@ -7518,6 +7518,846 @@
     ]
   },
   {
+    "title": "Test the active environments of a Micronaut application",
+    "intro": "Learn how to verify which environments are active when you run Micronaut tests.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "environments",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-active-environments",
+    "url": "https://guides.micronaut.io/micronaut-testing-active-environments-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-active-environments-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-active-environments-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-active-environments-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-active-environments-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-active-environments-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a Micronaut bean is annotated",
+    "intro": "Learn how to verify a Micronaut bean carries an annotation by querying its compile-time annotation metadata.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "beans",
+      "annotations",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-bean-annotated",
+    "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a bean exists in a Micronaut application",
+    "intro": "Learn how to verify the Micronaut application context contains a bean of a given type.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "beans",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-bean-exists",
+    "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a Micronaut controller returns HTML",
+    "intro": "Learn how to test a Micronaut controller which renders an HTML view.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "views",
+      "thymeleaf",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-controller-html",
+    "url": "https://guides.micronaut.io/micronaut-testing-controller-html-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-controller-html-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-controller-html-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-controller-html-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-controller-html-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-controller-html-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a Micronaut controller returns a cookie",
+    "intro": "Learn how to test a Micronaut controller which sets a cookie in the response.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "cookies",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-cookie",
+    "url": "https://guides.micronaut.io/micronaut-testing-cookie-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-cookie-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-cookie-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-cookie-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-cookie-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-cookie-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a class is introspected in a Micronaut application",
+    "intro": "Learn how to verify Micronaut generates bean introspection metadata for a class.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "introspection",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-introspection",
+    "url": "https://guides.micronaut.io/micronaut-testing-introspection-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-introspection-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-introspection-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-introspection-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-introspection-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-introspection-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test JSON deserialization in a Micronaut application",
+    "intro": "Learn how to verify JSON deserializes to the expected object with the Micronaut JsonMapper API.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "serialization",
+      "json",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-json-deserialization",
+    "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test JSON serialization in a Micronaut application",
+    "intro": "Learn how to verify an object serializes to the expected JSON with the Micronaut JsonMapper API.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "serialization",
+      "json",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-json-serialization",
+    "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test every message is localized in a Micronaut application",
+    "intro": "Learn how to verify every key of the default messages bundle is present in each localized bundle.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "i18n",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-localization",
+    "url": "https://guides.micronaut.io/micronaut-testing-localization-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-localization-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-localization-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-localization-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-localization-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-localization-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test method parameter validation in a Micronaut application",
+    "intro": "Learn how to verify Micronaut validates the constraints declared on the parameters of a bean method.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-method-parameter-validation",
+    "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a field is optional with Micronaut Validation",
+    "intro": "Learn how to verify a field is optional by validating an instance with Micronaut Validation.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-optional-field",
+    "url": "https://guides.micronaut.io/micronaut-testing-optional-field-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-optional-field-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-optional-field-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-optional-field-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-optional-field-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-optional-field-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a Micronaut bean is unique or primary",
+    "intro": "Learn how to verify Micronaut resolves a single bean when a type has multiple candidates.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "beans",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-primary-bean",
+    "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a redirection in a Micronaut application",
+    "intro": "Learn how to test a Micronaut controller which responds with an HTTP redirection.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "redirection",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-redirection",
+    "url": "https://guides.micronaut.io/micronaut-testing-redirection-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-redirection-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-redirection-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-redirection-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-redirection-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-redirection-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a field is required with Micronaut Validation",
+    "intro": "Learn how to verify a field is required by validating an instance with Micronaut Validation.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-required-field",
+    "url": "https://guides.micronaut.io/micronaut-testing-required-field-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-required-field-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-required-field-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-required-field-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-required-field-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-required-field-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a Micronaut application with security disabled",
+    "intro": "Learn how to disable Micronaut Security in a test.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "security",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-security-disabled",
+    "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test a class is serializable with Micronaut Serialization",
+    "intro": "Learn how to verify Micronaut Serialization can serialize and deserialize a class.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "serialization",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-serdeable",
+    "url": "https://guides.micronaut.io/micronaut-testing-serdeable-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-serdeable-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-serdeable-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-serdeable-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-serdeable-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-serdeable-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test static resources in a Micronaut application",
+    "intro": "Learn how to verify a Micronaut application serves a static resource.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "static-resources",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-static-resources",
+    "url": "https://guides.micronaut.io/micronaut-testing-static-resources-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-static-resources-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-static-resources-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-static-resources-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-static-resources-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-static-resources-maven-groovy/"
+      }
+    ]
+  },
+  {
+    "title": "Test view rendering in a Micronaut application",
+    "intro": "Learn how to test how a Micronaut view renders without HTTP or the embedded server.",
+    "authors": [
+      "Sergio del Amo"
+    ],
+    "tags": [
+      "test",
+      "views",
+      "thymeleaf",
+      "validation",
+      "testing"
+    ],
+    "category": "Testing",
+    "categories": [
+      "Testing"
+    ],
+    "publicationDate": "2026-10-26",
+    "slug": "micronaut-testing-view-rendering",
+    "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-gradle-java/",
+    "options": [
+      {
+        "buildTool": "GRADLE",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-gradle-java/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "KOTLIN",
+        "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-gradle-kotlin/"
+      },
+      {
+        "buildTool": "GRADLE",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-gradle-groovy/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "JAVA",
+        "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-maven-java/"
+      },
+      {
+        "buildTool": "MAVEN",
+        "language": "GROOVY",
+        "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-maven-groovy/"
+      }
+    ]
+  },
+  {
     "title": "Micronaut Token Propagation",
     "intro": "Learn how to leverage token propagation in the Micronaut framework to simplify your code while keeping your microservices secure.",
     "authors": [

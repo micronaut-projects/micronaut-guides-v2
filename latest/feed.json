@@ -3728,6 +3728,342 @@
       "language": "LANG_ENGLISH"
     },
     {
+      "id": "micronaut-testing-active-environments",
+      "url": "https://guides.micronaut.io/micronaut-testing-active-environments-gradle-java/",
+      "title": "Test the active environments of a Micronaut application",
+      "content_text": "Learn how to verify which environments are active when you run Micronaut tests.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "environments",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-bean-annotated",
+      "url": "https://guides.micronaut.io/micronaut-testing-bean-annotated-gradle-java/",
+      "title": "Test a Micronaut bean is annotated",
+      "content_text": "Learn how to verify a Micronaut bean carries an annotation by querying its compile-time annotation metadata.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "annotations",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-bean-exists",
+      "url": "https://guides.micronaut.io/micronaut-testing-bean-exists-gradle-java/",
+      "title": "Test a bean exists in a Micronaut application",
+      "content_text": "Learn how to verify the Micronaut application context contains a bean of a given type.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-controller-html",
+      "url": "https://guides.micronaut.io/micronaut-testing-controller-html-gradle-java/",
+      "title": "Test a Micronaut controller returns HTML",
+      "content_text": "Learn how to test a Micronaut controller which renders an HTML view.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "views",
+        "thymeleaf",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-cookie",
+      "url": "https://guides.micronaut.io/micronaut-testing-cookie-gradle-java/",
+      "title": "Test a Micronaut controller returns a cookie",
+      "content_text": "Learn how to test a Micronaut controller which sets a cookie in the response.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "cookies",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-introspection",
+      "url": "https://guides.micronaut.io/micronaut-testing-introspection-gradle-java/",
+      "title": "Test a class is introspected in a Micronaut application",
+      "content_text": "Learn how to verify Micronaut generates bean introspection metadata for a class.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "introspection",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-json-deserialization",
+      "url": "https://guides.micronaut.io/micronaut-testing-json-deserialization-gradle-java/",
+      "title": "Test JSON deserialization in a Micronaut application",
+      "content_text": "Learn how to verify JSON deserializes to the expected object with the Micronaut JsonMapper API.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "json",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-json-serialization",
+      "url": "https://guides.micronaut.io/micronaut-testing-json-serialization-gradle-java/",
+      "title": "Test JSON serialization in a Micronaut application",
+      "content_text": "Learn how to verify an object serializes to the expected JSON with the Micronaut JsonMapper API.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "json",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-localization",
+      "url": "https://guides.micronaut.io/micronaut-testing-localization-gradle-java/",
+      "title": "Test every message is localized in a Micronaut application",
+      "content_text": "Learn how to verify every key of the default messages bundle is present in each localized bundle.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "i18n",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-method-parameter-validation",
+      "url": "https://guides.micronaut.io/micronaut-testing-method-parameter-validation-gradle-java/",
+      "title": "Test method parameter validation in a Micronaut application",
+      "content_text": "Learn how to verify Micronaut validates the constraints declared on the parameters of a bean method.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-optional-field",
+      "url": "https://guides.micronaut.io/micronaut-testing-optional-field-gradle-java/",
+      "title": "Test a field is optional with Micronaut Validation",
+      "content_text": "Learn how to verify a field is optional by validating an instance with Micronaut Validation.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-primary-bean",
+      "url": "https://guides.micronaut.io/micronaut-testing-primary-bean-gradle-java/",
+      "title": "Test a Micronaut bean is unique or primary",
+      "content_text": "Learn how to verify Micronaut resolves a single bean when a type has multiple candidates.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-redirection",
+      "url": "https://guides.micronaut.io/micronaut-testing-redirection-gradle-java/",
+      "title": "Test a redirection in a Micronaut application",
+      "content_text": "Learn how to test a Micronaut controller which responds with an HTTP redirection.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "redirection",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-required-field",
+      "url": "https://guides.micronaut.io/micronaut-testing-required-field-gradle-java/",
+      "title": "Test a field is required with Micronaut Validation",
+      "content_text": "Learn how to verify a field is required by validating an instance with Micronaut Validation.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-security-disabled",
+      "url": "https://guides.micronaut.io/micronaut-testing-security-disabled-gradle-java/",
+      "title": "Test a Micronaut application with security disabled",
+      "content_text": "Learn how to disable Micronaut Security in a test.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "security",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-serdeable",
+      "url": "https://guides.micronaut.io/micronaut-testing-serdeable-gradle-java/",
+      "title": "Test a class is serializable with Micronaut Serialization",
+      "content_text": "Learn how to verify Micronaut Serialization can serialize and deserialize a class.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-static-resources",
+      "url": "https://guides.micronaut.io/micronaut-testing-static-resources-gradle-java/",
+      "title": "Test static resources in a Micronaut application",
+      "content_text": "Learn how to verify a Micronaut application serves a static resource.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "static-resources",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
+      "id": "micronaut-testing-view-rendering",
+      "url": "https://guides.micronaut.io/micronaut-testing-view-rendering-gradle-java/",
+      "title": "Test view rendering in a Micronaut application",
+      "content_text": "Learn how to test how a Micronaut view renders without HTTP or the embedded server.",
+      "date_published": "2026-10-26T00:00:00Z",
+      "authors": [
+        {
+          "name": "Sergio del Amo"
+        }
+      ],
+      "tags": [
+        "test",
+        "views",
+        "thymeleaf",
+        "validation",
+        "testing"
+      ],
+      "language": "LANG_ENGLISH"
+    },
+    {
       "id": "micronaut-token-propagation",
       "url": "https://guides.micronaut.io/micronaut-token-propagation-gradle-java/",
       "title": "Micronaut Token Propagation",

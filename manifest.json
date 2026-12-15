@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:04:33.228Z",
-  "guideCount": 190,
+  "generatedAt": "2026-12-15T05:20:53.401Z",
+  "guideCount": 208,
   "guides": [
     {
       "slug": "micronaut-object-storage-azure",
@@ -355,6 +355,1404 @@
           "file": "micronaut-mateu-maven-java.html",
           "fragment": "fragments/micronaut-mateu-maven-java.html",
           "zipUrl": "micronaut-mateu-maven-java.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-bean-exists",
+      "title": "Test a bean exists in a Micronaut application",
+      "intro": "Learn how to verify the Micronaut application context contains a bean of a given type.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-bean-exists.html",
+      "defaultOptionFile": "micronaut-testing-bean-exists-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-bean-exists-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-exists-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-bean-exists-gradle-java.html",
+          "zipUrl": "micronaut-testing-bean-exists-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-exists-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-exists-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-bean-exists-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-bean-exists-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-exists-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-exists-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-bean-exists-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-bean-exists-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-exists-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-bean-exists-maven-java.html",
+          "fragment": "fragments/micronaut-testing-bean-exists-maven-java.html",
+          "zipUrl": "micronaut-testing-bean-exists-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-exists-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-bean-exists-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-bean-exists-maven-groovy.html",
+          "zipUrl": "micronaut-testing-bean-exists-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-introspection",
+      "title": "Test a class is introspected in a Micronaut application",
+      "intro": "Learn how to verify Micronaut generates bean introspection metadata for a class.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "introspection",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-introspection.html",
+      "defaultOptionFile": "micronaut-testing-introspection-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-introspection-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-introspection-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-introspection-gradle-java.html",
+          "zipUrl": "micronaut-testing-introspection-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-introspection-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-introspection-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-introspection-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-introspection-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-introspection-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-introspection-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-introspection-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-introspection-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-introspection-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-introspection-maven-java.html",
+          "fragment": "fragments/micronaut-testing-introspection-maven-java.html",
+          "zipUrl": "micronaut-testing-introspection-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-introspection-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-introspection-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-introspection-maven-groovy.html",
+          "zipUrl": "micronaut-testing-introspection-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-serdeable",
+      "title": "Test a class is serializable with Micronaut Serialization",
+      "intro": "Learn how to verify Micronaut Serialization can serialize and deserialize a class.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-serdeable.html",
+      "defaultOptionFile": "micronaut-testing-serdeable-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-serdeable-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-serdeable-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-serdeable-gradle-java.html",
+          "zipUrl": "micronaut-testing-serdeable-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-serdeable-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-serdeable-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-serdeable-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-serdeable-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-serdeable-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-serdeable-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-serdeable-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-serdeable-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-serdeable-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-serdeable-maven-java.html",
+          "fragment": "fragments/micronaut-testing-serdeable-maven-java.html",
+          "zipUrl": "micronaut-testing-serdeable-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-serdeable-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-serdeable-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-serdeable-maven-groovy.html",
+          "zipUrl": "micronaut-testing-serdeable-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-optional-field",
+      "title": "Test a field is optional with Micronaut Validation",
+      "intro": "Learn how to verify a field is optional by validating an instance with Micronaut Validation.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-optional-field.html",
+      "defaultOptionFile": "micronaut-testing-optional-field-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-optional-field-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-optional-field-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-optional-field-gradle-java.html",
+          "zipUrl": "micronaut-testing-optional-field-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-optional-field-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-optional-field-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-optional-field-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-optional-field-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-optional-field-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-optional-field-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-optional-field-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-optional-field-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-optional-field-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-optional-field-maven-java.html",
+          "fragment": "fragments/micronaut-testing-optional-field-maven-java.html",
+          "zipUrl": "micronaut-testing-optional-field-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-optional-field-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-optional-field-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-optional-field-maven-groovy.html",
+          "zipUrl": "micronaut-testing-optional-field-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-required-field",
+      "title": "Test a field is required with Micronaut Validation",
+      "intro": "Learn how to verify a field is required by validating an instance with Micronaut Validation.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-required-field.html",
+      "defaultOptionFile": "micronaut-testing-required-field-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-required-field-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-required-field-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-required-field-gradle-java.html",
+          "zipUrl": "micronaut-testing-required-field-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-required-field-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-required-field-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-required-field-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-required-field-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-required-field-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-required-field-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-required-field-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-required-field-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-required-field-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-required-field-maven-java.html",
+          "fragment": "fragments/micronaut-testing-required-field-maven-java.html",
+          "zipUrl": "micronaut-testing-required-field-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-required-field-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-required-field-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-required-field-maven-groovy.html",
+          "zipUrl": "micronaut-testing-required-field-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-security-disabled",
+      "title": "Test a Micronaut application with security disabled",
+      "intro": "Learn how to disable Micronaut Security in a test.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "security",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 25,
+      "overviewFile": "micronaut-testing-security-disabled.html",
+      "defaultOptionFile": "micronaut-testing-security-disabled-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-security-disabled-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-security-disabled-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-security-disabled-gradle-java.html",
+          "zipUrl": "micronaut-testing-security-disabled-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-security-disabled-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-security-disabled-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-security-disabled-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-security-disabled-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-security-disabled-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-security-disabled-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-security-disabled-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-security-disabled-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-security-disabled-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-security-disabled-maven-java.html",
+          "fragment": "fragments/micronaut-testing-security-disabled-maven-java.html",
+          "zipUrl": "micronaut-testing-security-disabled-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-security-disabled-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-security-disabled-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-security-disabled-maven-groovy.html",
+          "zipUrl": "micronaut-testing-security-disabled-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-bean-annotated",
+      "title": "Test a Micronaut bean is annotated",
+      "intro": "Learn how to verify a Micronaut bean carries an annotation by querying its compile-time annotation metadata.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "annotations",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-bean-annotated.html",
+      "defaultOptionFile": "micronaut-testing-bean-annotated-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-bean-annotated-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-annotated-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-bean-annotated-gradle-java.html",
+          "zipUrl": "micronaut-testing-bean-annotated-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-annotated-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-annotated-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-bean-annotated-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-bean-annotated-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-annotated-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-bean-annotated-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-bean-annotated-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-bean-annotated-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-annotated-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-bean-annotated-maven-java.html",
+          "fragment": "fragments/micronaut-testing-bean-annotated-maven-java.html",
+          "zipUrl": "micronaut-testing-bean-annotated-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-bean-annotated-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-bean-annotated-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-bean-annotated-maven-groovy.html",
+          "zipUrl": "micronaut-testing-bean-annotated-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-primary-bean",
+      "title": "Test a Micronaut bean is unique or primary",
+      "intro": "Learn how to verify Micronaut resolves a single bean when a type has multiple candidates.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "beans",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-primary-bean.html",
+      "defaultOptionFile": "micronaut-testing-primary-bean-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-primary-bean-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-primary-bean-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-primary-bean-gradle-java.html",
+          "zipUrl": "micronaut-testing-primary-bean-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-primary-bean-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-primary-bean-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-primary-bean-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-primary-bean-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-primary-bean-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-primary-bean-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-primary-bean-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-primary-bean-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-primary-bean-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-primary-bean-maven-java.html",
+          "fragment": "fragments/micronaut-testing-primary-bean-maven-java.html",
+          "zipUrl": "micronaut-testing-primary-bean-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-primary-bean-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-primary-bean-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-primary-bean-maven-groovy.html",
+          "zipUrl": "micronaut-testing-primary-bean-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-cookie",
+      "title": "Test a Micronaut controller returns a cookie",
+      "intro": "Learn how to test a Micronaut controller which sets a cookie in the response.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "cookies",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 30,
+      "overviewFile": "micronaut-testing-cookie.html",
+      "defaultOptionFile": "micronaut-testing-cookie-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-cookie-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-cookie-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-cookie-gradle-java.html",
+          "zipUrl": "micronaut-testing-cookie-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-cookie-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-cookie-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-cookie-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-cookie-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-cookie-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-cookie-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-cookie-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-cookie-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-cookie-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-cookie-maven-java.html",
+          "fragment": "fragments/micronaut-testing-cookie-maven-java.html",
+          "zipUrl": "micronaut-testing-cookie-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-cookie-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-cookie-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-cookie-maven-groovy.html",
+          "zipUrl": "micronaut-testing-cookie-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-controller-html",
+      "title": "Test a Micronaut controller returns HTML",
+      "intro": "Learn how to test a Micronaut controller which renders an HTML view.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "views",
+        "thymeleaf",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 25,
+      "overviewFile": "micronaut-testing-controller-html.html",
+      "defaultOptionFile": "micronaut-testing-controller-html-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-controller-html-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-controller-html-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-controller-html-gradle-java.html",
+          "zipUrl": "micronaut-testing-controller-html-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-controller-html-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-controller-html-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-controller-html-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-controller-html-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-controller-html-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-controller-html-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-controller-html-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-controller-html-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-controller-html-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-controller-html-maven-java.html",
+          "fragment": "fragments/micronaut-testing-controller-html-maven-java.html",
+          "zipUrl": "micronaut-testing-controller-html-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-controller-html-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-controller-html-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-controller-html-maven-groovy.html",
+          "zipUrl": "micronaut-testing-controller-html-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-redirection",
+      "title": "Test a redirection in a Micronaut application",
+      "intro": "Learn how to test a Micronaut controller which responds with an HTTP redirection.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "redirection",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 30,
+      "overviewFile": "micronaut-testing-redirection.html",
+      "defaultOptionFile": "micronaut-testing-redirection-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-redirection-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-redirection-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-redirection-gradle-java.html",
+          "zipUrl": "micronaut-testing-redirection-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-redirection-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-redirection-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-redirection-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-redirection-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-redirection-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-redirection-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-redirection-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-redirection-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-redirection-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-redirection-maven-java.html",
+          "fragment": "fragments/micronaut-testing-redirection-maven-java.html",
+          "zipUrl": "micronaut-testing-redirection-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-redirection-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-redirection-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-redirection-maven-groovy.html",
+          "zipUrl": "micronaut-testing-redirection-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-localization",
+      "title": "Test every message is localized in a Micronaut application",
+      "intro": "Learn how to verify every key of the default messages bundle is present in each localized bundle.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "i18n",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 40,
+      "overviewFile": "micronaut-testing-localization.html",
+      "defaultOptionFile": "micronaut-testing-localization-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-localization-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-localization-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-localization-gradle-java.html",
+          "zipUrl": "micronaut-testing-localization-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-localization-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-localization-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-localization-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-localization-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-localization-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-localization-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-localization-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-localization-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-localization-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-localization-maven-java.html",
+          "fragment": "fragments/micronaut-testing-localization-maven-java.html",
+          "zipUrl": "micronaut-testing-localization-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-localization-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-localization-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-localization-maven-groovy.html",
+          "zipUrl": "micronaut-testing-localization-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-json-deserialization",
+      "title": "Test JSON deserialization in a Micronaut application",
+      "intro": "Learn how to verify JSON deserializes to the expected object with the Micronaut JsonMapper API.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "json",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-json-deserialization.html",
+      "defaultOptionFile": "micronaut-testing-json-deserialization-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-json-deserialization-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-deserialization-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-json-deserialization-gradle-java.html",
+          "zipUrl": "micronaut-testing-json-deserialization-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-json-deserialization-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-deserialization-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-json-deserialization-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-json-deserialization-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-json-deserialization-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-deserialization-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-json-deserialization-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-json-deserialization-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-json-deserialization-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-json-deserialization-maven-java.html",
+          "fragment": "fragments/micronaut-testing-json-deserialization-maven-java.html",
+          "zipUrl": "micronaut-testing-json-deserialization-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-json-deserialization-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-json-deserialization-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-json-deserialization-maven-groovy.html",
+          "zipUrl": "micronaut-testing-json-deserialization-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-json-serialization",
+      "title": "Test JSON serialization in a Micronaut application",
+      "intro": "Learn how to verify an object serializes to the expected JSON with the Micronaut JsonMapper API.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "serialization",
+        "json",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-json-serialization.html",
+      "defaultOptionFile": "micronaut-testing-json-serialization-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-json-serialization-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-serialization-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-json-serialization-gradle-java.html",
+          "zipUrl": "micronaut-testing-json-serialization-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-json-serialization-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-serialization-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-json-serialization-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-json-serialization-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-json-serialization-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-json-serialization-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-json-serialization-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-json-serialization-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-json-serialization-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-json-serialization-maven-java.html",
+          "fragment": "fragments/micronaut-testing-json-serialization-maven-java.html",
+          "zipUrl": "micronaut-testing-json-serialization-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-json-serialization-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-json-serialization-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-json-serialization-maven-groovy.html",
+          "zipUrl": "micronaut-testing-json-serialization-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-method-parameter-validation",
+      "title": "Test method parameter validation in a Micronaut application",
+      "intro": "Learn how to verify Micronaut validates the constraints declared on the parameters of a bean method.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 40,
+      "overviewFile": "micronaut-testing-method-parameter-validation.html",
+      "defaultOptionFile": "micronaut-testing-method-parameter-validation-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-method-parameter-validation-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-method-parameter-validation-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-method-parameter-validation-gradle-java.html",
+          "zipUrl": "micronaut-testing-method-parameter-validation-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-method-parameter-validation-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-method-parameter-validation-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-method-parameter-validation-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-method-parameter-validation-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-method-parameter-validation-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-method-parameter-validation-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-method-parameter-validation-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-method-parameter-validation-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-method-parameter-validation-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-method-parameter-validation-maven-java.html",
+          "fragment": "fragments/micronaut-testing-method-parameter-validation-maven-java.html",
+          "zipUrl": "micronaut-testing-method-parameter-validation-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-method-parameter-validation-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-method-parameter-validation-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-method-parameter-validation-maven-groovy.html",
+          "zipUrl": "micronaut-testing-method-parameter-validation-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-static-resources",
+      "title": "Test static resources in a Micronaut application",
+      "intro": "Learn how to verify a Micronaut application serves a static resource.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "static-resources",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 30,
+      "overviewFile": "micronaut-testing-static-resources.html",
+      "defaultOptionFile": "micronaut-testing-static-resources-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-static-resources-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-static-resources-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-static-resources-gradle-java.html",
+          "zipUrl": "micronaut-testing-static-resources-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-static-resources-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-static-resources-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-static-resources-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-static-resources-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-static-resources-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-static-resources-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-static-resources-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-static-resources-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-static-resources-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-static-resources-maven-java.html",
+          "fragment": "fragments/micronaut-testing-static-resources-maven-java.html",
+          "zipUrl": "micronaut-testing-static-resources-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-static-resources-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-static-resources-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-static-resources-maven-groovy.html",
+          "zipUrl": "micronaut-testing-static-resources-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-active-environments",
+      "title": "Test the active environments of a Micronaut application",
+      "intro": "Learn how to verify which environments are active when you run Micronaut tests.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "environments",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 35,
+      "overviewFile": "micronaut-testing-active-environments.html",
+      "defaultOptionFile": "micronaut-testing-active-environments-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-active-environments-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-active-environments-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-active-environments-gradle-java.html",
+          "zipUrl": "micronaut-testing-active-environments-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-active-environments-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-active-environments-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-active-environments-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-active-environments-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-active-environments-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-active-environments-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-active-environments-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-active-environments-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-active-environments-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-active-environments-maven-java.html",
+          "fragment": "fragments/micronaut-testing-active-environments-maven-java.html",
+          "zipUrl": "micronaut-testing-active-environments-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-active-environments-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-active-environments-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-active-environments-maven-groovy.html",
+          "zipUrl": "micronaut-testing-active-environments-maven-groovy.zip"
+        }
+      ]
+    },
+    {
+      "slug": "micronaut-testing-view-rendering",
+      "title": "Test view rendering in a Micronaut application",
+      "intro": "Learn how to test how a Micronaut view renders without HTTP or the embedded server.",
+      "authors": [
+        "Sergio del Amo"
+      ],
+      "tags": [
+        "test",
+        "views",
+        "thymeleaf",
+        "validation",
+        "testing"
+      ],
+      "categories": [
+        "Testing"
+      ],
+      "publicationDate": "2026-10-26",
+      "estimatedMinutes": 30,
+      "overviewFile": "micronaut-testing-view-rendering.html",
+      "defaultOptionFile": "micronaut-testing-view-rendering-gradle-java.html",
+      "options": [
+        {
+          "id": "micronaut-testing-view-rendering-gradle-java",
+          "label": "Java / Gradle",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-view-rendering-gradle-java.html",
+          "fragment": "fragments/micronaut-testing-view-rendering-gradle-java.html",
+          "zipUrl": "micronaut-testing-view-rendering-gradle-java.zip"
+        },
+        {
+          "id": "micronaut-testing-view-rendering-gradle-kotlin",
+          "label": "Kotlin / Gradle",
+          "language": "kotlin",
+          "languageLabel": "Kotlin",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-view-rendering-gradle-kotlin.html",
+          "fragment": "fragments/micronaut-testing-view-rendering-gradle-kotlin.html",
+          "zipUrl": "micronaut-testing-view-rendering-gradle-kotlin.zip"
+        },
+        {
+          "id": "micronaut-testing-view-rendering-gradle-groovy",
+          "label": "Groovy / Gradle",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "gradle",
+          "buildToolLabel": "Gradle",
+          "file": "micronaut-testing-view-rendering-gradle-groovy.html",
+          "fragment": "fragments/micronaut-testing-view-rendering-gradle-groovy.html",
+          "zipUrl": "micronaut-testing-view-rendering-gradle-groovy.zip"
+        },
+        {
+          "id": "micronaut-testing-view-rendering-maven-java",
+          "label": "Java / Maven",
+          "language": "java",
+          "languageLabel": "Java",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-view-rendering-maven-java.html",
+          "fragment": "fragments/micronaut-testing-view-rendering-maven-java.html",
+          "zipUrl": "micronaut-testing-view-rendering-maven-java.zip"
+        },
+        {
+          "id": "micronaut-testing-view-rendering-maven-groovy",
+          "label": "Groovy / Maven",
+          "language": "groovy",
+          "languageLabel": "Groovy",
+          "buildTool": "maven",
+          "buildToolLabel": "Maven",
+          "file": "micronaut-testing-view-rendering-maven-groovy.html",
+          "fragment": "fragments/micronaut-testing-view-rendering-maven-groovy.html",
+          "zipUrl": "micronaut-testing-view-rendering-maven-groovy.zip"
         }
       ]
     },
